@@ -1,1 +1,1 @@
-Greek gods will guide you 
+Project notes update 
