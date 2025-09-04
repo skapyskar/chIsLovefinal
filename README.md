@@ -1,1 +1,1 @@
-Initial bootstrap 
+Greek gods will guide you 
